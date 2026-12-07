@@ -2086,13 +2086,12 @@ process.on("uncaughtException", (err) => {
   );
 });
 
-process.on("unhandledRejection", (reason) => {
-  const msg = String(reason);
-  addLog(`[FATAL] Unhandled Rejection: ${reason}`);
-  botState.errors.push({ type: "rejection", message: msg, time: Date.now() });
-  if (botState.errors.length > 100) {
-    botState.errors = botState.errors.slice(-50);
-  }
+const detail =
+  reason instanceof Error
+    ? reason.stack || reason.message
+    : String(reason);
+
+addLog(`[FATAL] Unhandled Rejection:\n${detail}`);
 
   const isNetworkError =
     msg.includes("ETIMEDOUT") ||
