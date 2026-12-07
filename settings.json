@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "wintage.aternos.me",
-    "port": 48461,
+    "ip": "brotherhoodS1.aternos.me",
+    "port": 27517,
     "version": "1.20.1",
     "try-creative": false
   },
