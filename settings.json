@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "brotherhoodS1.aternos.me",
-    "port": 27517,
+    "ip": "whowins.aternos.me",
+    "port": 46719,
     "version": "1.20.1",
     "try-creative": false
   },
