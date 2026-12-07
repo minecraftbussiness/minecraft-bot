@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "whowins.aternos.me",
-    "port": 46719,
+    "ip": "wintage.aternos.me",
+    "port": 48461,
     "version": "1.20.1",
     "try-creative": false
   },
